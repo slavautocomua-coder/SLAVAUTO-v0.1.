@@ -67,7 +67,7 @@ menu.addEventListener('click',function(){const open=nav.classList.toggle('open')
 nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');});});
 const modes=document.querySelectorAll('.mode'),input=document.getElementById('partsInput');let selected='VIN';
 modes.forEach(function(btn){btn.addEventListener('click',function(){modes.forEach(function(b){b.classList.remove('active');});btn.classList.add('active');selected=btn.dataset.mode;input.placeholder=selected==='VIN'?'Введіть VIN-код (17 символів)':selected==='Артикул'?'Введіть артикул запчастини':'Введіть назву запчастини';});});
-document.getElementById('partsForm').addEventListener('submit',function(e){e.preventDefault();const val=input.value.trim();if(!val)return;const msg='Вітаю! Потрібен підбір запчастини. Тип запиту: '+selected+'. Дані: '+val;window.open('https://wa.me/380955336187?text='+encodeURIComponent(msg),'_blank','noopener');});
+document.getElementById('partsForm').addEventListener('submit',function(e){e.preventDefault();const val=input.value.trim();if(!val)return;const msg='Вітаю! Потрібен підбір запчастини. Тип запиту: '+selected+'. Дані: '+val;window.open('https://wa.me/380990303718?text='+encodeURIComponent(msg),'_blank','noopener');});
 document.getElementById('year').textContent=new Date().getFullYear();
 })();
 </script>
